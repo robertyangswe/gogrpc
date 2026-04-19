@@ -1,0 +1,12 @@
+# Go build output
+*.exe
+*.test
+*.out
+
+# Dependency cache (not committed; restored by go mod download)
+vendor/
+
+# Generated proto stubs are intentionally committed so you can run
+# the code without needing protoc installed.
+# If you prefer not to commit them, uncomment the next two lines:
+# generated/
